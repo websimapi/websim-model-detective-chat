@@ -135,11 +135,6 @@ textarea:focus {
     cursor: pointer;
     transition: all 0.3s;
     color: white;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    min-width: 48px;
-    min-height: 48px;
 }
 
 .send-btn:hover:not(:disabled) {
@@ -147,14 +142,14 @@ textarea:focus {
     box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
 }
 
+.send-btn:active:not(:disabled) {
+    transform: translateY(0);
+    box-shadow: 0 2px 6px rgba(102, 126, 234, 0.2);
+}
+
 .send-btn:disabled {
     opacity: 0.5;
     cursor: not-allowed;
-}
-
-.send-btn:active:not(:disabled) {
-    transform: translateY(0);
-    box-shadow: 0 2px 8px rgba(102, 126, 234, 0.3);
 }
 
 .tips {
